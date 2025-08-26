@@ -1,0 +1,13 @@
+# Web server / API
+fastapi
+uvicorn
+
+# HTTP client
+httpx
+
+# Data validation
+pydantic
+
+# Utilities
+python-dotenv   # so client/main.py can load .env automatically
+requests        # used in client/main.py
